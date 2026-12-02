@@ -6,13 +6,14 @@ Run the following command in this directory on Linux with Python 3.10 or later a
 python3 verify.py
 ```
 
-The script checks the two lower witnesses, rebuilds the whole one-direction transfer, identifies its cyclic tight arcs, and checks all 24 determinant contradictions. Temporary files disappear on exit. Allow several minutes for the full graph and at least 1 GiB of available RAM. The full graph has 549,120,915 labeled arcs. The verifier streams these arcs, retaining only the tight ones in memory. The result uses exact integer tests throughout.
+The script checks the ten-set and triple witnesses, rebuilds the whole one-direction transfer, identifies its cyclic tight arcs, and checks all 24 determinant contradictions. Temporary files disappear on exit. Allow several minutes for the full graph and at least 1 GiB of available RAM. The full graph has 549,120,915 labeled arcs. The verifier streams these arcs, retaining only the tight ones in memory. The result uses exact integer tests throughout.
 
 For a short run, use `python3 verify.py --quick`. This checks the integers, reversal word, chamber family and all local determinant contradictions using the 70 supplied recurrent arcs. The full run additionally establishes that these are exactly the recurrent tight arcs of the regenerated graph.
 
 ## Geometric and combinatorial witnesses
 
 - `full10_straight35.json` contains 35 points with integer coordinates. The checker tests that every triple has nonzero determinant and counts the 110 oriented pairs with exactly nine other points on their exterior side.
+- `small3_points.json` contains integer coordinates attaining the triple count `floor(11n/6)` for each size from 8 through 15 and for size 19. The same checker counts oriented pairs with exactly two other points on their exterior side.
 - `explicit_wiring/ten_sets_wiring35.json` lists the 595 adjacent transpositions of one reversal word. The checker verifies that each swap creates an inversion and counts the union of the actual first and last ten-subsets visited. There are 55 swaps at position 10, 56 at position 25, and 111 distinct ten-sets.
 - `full10_pseudo35.json` gives an additional certificate with a linear order and a strongly separated collection of 113 half-turn chambers. Their lower chambers and complementary upper chambers supply 111 distinct ten-subsets. The explicit word can be checked directly without a chamber completion theorem.
 
