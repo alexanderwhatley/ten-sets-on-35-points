@@ -1,0 +1,38 @@
++ python verify_periodic_quadratics.py rank1.json rank2.json rank3.json rank4.json rank5_witness.json rank6_witness.json rank7_witness.json rank8_witness.json rank9_witness.json r307_relative_witness.json policy11_36_11_witness.json straight_period17.json
+examples/rank1.json 1 rank edges per 1 labels
+examples/rank2.json 3 rank edges per 2 labels
+examples/rank3.json 11 rank edges per 6 labels
+examples/rank4.json 21 rank edges per 10 labels
+levels/higher_lower/rank5_witness.json 42 rank edges per 18 labels
+levels/higher_lower/rank6_witness.json 53 rank edges per 21 labels
+levels/higher_lower/rank7_witness.json 19 rank edges per 7 labels
+levels/higher_lower/rank8_witness.json 43 rank edges per 15 labels
+levels/higher_lower/rank9_witness.json 160 rank edges per 53 labels
+levels/higher_lower/r307_relative_witness.json 307 rank edges per 97 labels
+levels/beams/policy/policy11_36_11_witness.json 36 rank edges per 11 labels
+twelve/transfer/straight_period17.json 58 rank edges per 17 labels
++ c++ -O3 -std=c++20 verify.cpp -o scalar
++ scalar check 4 21 10 k4.bin
+rank 4 check, 23 physical matrices, 273 labeled actions, upper 21/10, H max 20
++ scalar check 5 7 3 k5.bin
+rank 5 check, 103 physical matrices, 1928 labeled actions, upper 7/3, H max 8
++ scalar check 6 53 21 k6.bin
+rank 6 check, 515 physical matrices, 14695 labeled actions, upper 53/21, H max 84
++ scalar check 7 19 7 k7.bin
+rank 7 check, 2799 physical matrices, 118723 labeled actions, upper 19/7, H max 32
++ scalar check 8 43 15 k8.bin
+rank 8 check, 16242 physical matrices, 1004530 labeled actions, upper 43/15, H max 90
++ scalar cycle 8 43 15 k8_cycle.txt
+rank 8 physical replay found a repeat after 2 laps; 86 exchanges per 30 labels
++ scalar check 9 160 53 k9.bin
+rank 9 check, 99355 physical matrices, 8824945 labeled actions, upper 160/53, H max 362
++ scalar cycle 9 160 53 k9_cycle.txt
+rank 9 physical replay found a repeat after 2 laps; 160 exchanges per 53 labels
++ scalar check 10 111 35 k10.bin
+rank 10 check, 634710 physical matrices, 79983430 labeled actions, upper 111/35, H max 261
++ scalar cycle 10 111 35 k10_cycle.txt
+rank 10 physical replay found a repeat after 2 laps; 111 exchanges per 35 labels
++ scalar check 11 89 27 k11.bin
+rank 11 check, 4204379 physical matrices, 744209771 labeled actions, upper 89/27, H max 237
++ scalar cycle 11 89 27 k11_cycle.txt
+rank 11 physical replay found a repeat after 2 laps; 89 exchanges per 27 labels

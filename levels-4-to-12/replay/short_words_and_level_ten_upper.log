@@ -1,0 +1,24 @@
++ python rank10_short_verify.py
+Future labels at gap 5 outnumber the union of required absent gaps [0, 2]: 5 > 2
+Word short A (and reflected B): 11 actions, 7 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
++ python rank11_separation_verify.py
+Word chart-8: 17 actions, 9 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word chart-91: 17 actions, 9 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+33 critical states and 39 labeled transitions, {27: 10} anchor excursions; longest critical path avoiding both words has 42 steps
+33 critical states and 39 labeled transitions, {27: 10} anchor excursions; longest critical path avoiding both words has 42 steps
++ python rank10_prefix_check.py rank10_finite_prefix.json
+Rank-ten integer lower witnesses verified at all sizes 10 through 110
+First strict rank-ten gap 85 248 248 249
++ python verify_92.py
+92 integer points, 4186 pairs checked, exactly 279 strict rank-eleven switches.
++ python check_rank11_envelope.py
+ full state shift 272..289 by 56; scalar onset 204; first strict separation 92; last equality of the two finite upper tables 611; strict thereafter.
+92 279 280
+111 342 343
+138 431 432
+149 467 468
+611 1990 1990
+612 1993 1994
++ c++ -O3 -std=c++20 verify_lean_rank10.cpp -o check10
++ check10 check rank10_short_words.txt lean_rank10_potential.bin
+finite projected seeds 443535, product states 634988, labeled allowed arcs 80039421, potential range 0..754, all 307/97 inequalities checked

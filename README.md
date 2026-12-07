@@ -45,3 +45,9 @@ g++ -std=c++20 -O3 compact_mean.cpp -o find_potential
 ```
 
 The last command writes `regenerated_potential.bin` and an equality circuit. A valid upper potential need not be unique. The supplied verifier checks its inequalities directly, without relying on a claim about how it was found.
+
+## Straight lines and pseudolines at levels four through twelve
+
+The [companion to the rank 4–12 paper](levels-4-to-12/) contains the verification code, integer drawings, graph certificates, and replay instructions. To check the finite formulas for ranks 4–9 and the full-turn examples at ranks 4 and 12, run `cd levels-4-to-12 && python3 verify.py finite` from the repository root. The companion README lists the commands for the rank 10–12 gap proofs.
+
+To recreate the certificate ZIP cited in the manuscript, run `python3 tools/package_levels_4_to_12.py` from the repository root. The script checks the SHA-256 digest of every input and of the finished archive.

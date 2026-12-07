@@ -1,0 +1,10 @@
+checked 1000000 classes, discovered 5439561
+checked 2000000 classes, discovered 6712656
+checked 3000000 classes, discovered 7439805
+checked 4000000 classes, discovered 8192709
+checked 5000000 classes, discovered 8806472
+checked 6000000 classes, discovered 9197395
+checked 7000000 classes, discovered 9387656
+checked 8000000 classes, discovered 9553255
+checked 9000000 classes, discovered 9658010
+9679697 classes, 3284270669 labeled actions, 1922222022 weighted inequalities. All 106 cyclic zero-cost actions match.

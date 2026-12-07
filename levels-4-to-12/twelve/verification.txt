@@ -1,0 +1,13 @@
+All 14 integer deletion drawings on 49 sites realize their slope orders.
+All geometric and endpoint identities hold over the rationals.
+Each pair of the three final conditions has a rational witness.
+Projection factor counts (3, 2, 1 variables): 10 17 48
+Open sectors (first, second, admissible second, admissible third): 21 163 130 523
+No open sector is feasible.
+Component 0: phase 25, all 19-step walks have the required 35 marks.
+Component 1: phase 14, all 19-step walks have the required 35 marks.
+Component 0: all 100 historical 68-step cuts contain the forbidden order.
+Component 1: all 100 historical 68-step cuts contain the forbidden order.
+Checked 103,765 extracted actions and both lists of 53 recurrent zero-cost arcs.
+Pseudoline construction: 140 exchanges per 41 labels.
+Straight construction: 58 exchanges per 17 labels.

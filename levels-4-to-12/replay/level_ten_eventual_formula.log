@@ -1,0 +1,51 @@
++ c++ -std=c++20 -O3 -shared -fPIC level_scan.cpp -lgmpxx -lgmp -o levels.so
++ python rank10_graft_check.py rank10_graft_bound.json --fast
+verified all 97 residue classes, exact in 52 maximum gap 1 uniform onset 4396 largest induction base 4492
++ python compact_boundary_check.py rank10_compact_bound.json --fast
+classes U−1 onset 1023 exact 52 residues
+early U−1 onset 1001 exact 25 residues
++ python summarize_rank10_finite.py rank10_combined_finite.json --fast
+All-size maximum upper minus checked lower 6 eventual maximum 5 exact large residues 11 finite records 379 cap families 108
+classes U−1 onset 1023 exact 52 residues
+early U−1 onset 1001 exact 25 residues
+ALL SIZES upper minus lower <= 5 through 1001 then <=1; verified cumulative-width cutoffs [(1, 1001), (2, 683), (3, 519), (4, 367), (5, 10)]
++ python compact_affine_options.py rank10_short_exact.json --verify
+AFFINE 35 423 1319 pad halo 0 0 cut 98 core 68 112
+AFFINE 91 382 1189 pad halo 0 0 cut 57 core 27 71
+EXACT U for all n >= 1451 largest base [1547, 'affine35', 5, 2, 4876]
++ python direct_cap_tiles.py rank10_direct_cap_sources_movable.json --verify
+successful affine35 423 1319 (178, (0, 0))
+successful affine91 382 1189 (234, (0, 0))
+successful rank10_boundaries/cap_r23.json@120 120 358 (39, (0, 0))
+successful rank10_boundaries/cap_r16.json@113 113 336 (57, (0, 0))
+successful rank10_boundaries/cap_r83.json@83 83 241 (41, (0, 0))
+successful rank10_boundaries/cap_r0.json@97 97 286 (41, (0, 0))
+successful rank10_boundaries/cap_r42.json@139 139 419 (40, (0, 0))
+successful rank10_boundaries/cap_r15.json@112 112 333 (56, (0, 0))
+successful rank10_boundaries/cap_r82.json@82 82 238 (40, (0, 0))
+successful rank10_boundaries/cap_r56.json@153 153 463 (56, (0, 0))
+successful rank10_boundaries/cap_r49.json@146 146 441 (40, (0, 0))
+successful rank10_boundaries/cap_r43.json@140 140 422 (41, (0, 0))
+successful rank10_boundaries/cap_r47.json@144 144 434 (39, (0, 0))
+successful caps/k10n438_target_small_boundary.json@147 147 445 (40, (0, 0))
+successful rank10_boundaries/cap_r64.json@161 161 488 (56, (0, 0))
+successful rank10_boundaries/cap_r52.json@149 149 450 (41, (0, 0))
+successful rank10_boundaries/cap_r48.json@145 145 438 (40, (0, 0))
+successful rank10_boundaries/cap_r57.json@154 154 466 (57, (0, 0))
+successful caps/k10n484_target_small_boundary.json@96 96 283 (40, (0, 0))
+successful caps/k10n428_target_small_boundary.json@137 137 413 (40, (0, 0))
+successful rank10_boundaries/cap_r39.json@136 136 409 (39, (0, 0))
+successful rank10_boundaries/cap_r80.json@80 80 232 (40, (0, 0))
+successful rank10_boundaries/cap_r81.json@81 81 235 (40, (0, 0))
+successful rank10_boundaries/cap_r25.json@122 122 365 (41, (0, 0))
+successful caps/k10n412_target_small_boundary.json@121 121 362 (40, (0, 0))
+successful caps/k10n439_target_small_boundary.json@148 148 448 (41, (0, 0))
+successful rank10_boundaries/cap_r67.json@164 164 498 (57, (0, 0))
+successful rank10_boundaries/cap_r59.json@156 156 472 (57, (0, 0))
+successful caps/k10n454_target_small_boundary.json@163 163 495 (56, (0, 0))
+successful rank10_boundaries/cap_r95.json@95 95 279 (40, (0, 0))
+successful rank10_boundaries/cap_r65.json@162 162 491 (55, (0, 0))
+successful caps/k10n429_target_small_boundary.json@138 138 416 (41, (0, 0))
+successful rank10_boundaries/cap_r58.json@155 155 469 (56, (0, 0))
++ python rank10_direct_aggregate.py rank10_final_bounds.json --verify
+Complete U−S enclosures: {0: 857, 1: 516, 2: 392, 3: 325, 4: 270, 5: 10} largest earliest purely parametric source 965 cutoff 869 finite width5 list [269]

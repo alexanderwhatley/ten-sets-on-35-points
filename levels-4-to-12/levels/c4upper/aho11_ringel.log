@@ -1,0 +1,6 @@
+patterns 2 matcher 33 changed base rows 194972 additional states 9585 total states 4213964 arcs 463326747 overlay arcs 61485594
+positive 79/24 at 14 sweeps
+positive 56/17 at 18 sweeps
+candidate 56/17 pass 20 changes 457002
+candidate 56/17 pass 40 changes 35820
+exact restricted mean 56/17 equality 168/51 H0..153 final iterations 50 seconds 1944.37

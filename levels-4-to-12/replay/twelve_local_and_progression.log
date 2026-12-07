@@ -1,0 +1,86 @@
++ python verify.py
+All 14 integer deletion drawings on 49 sites realize their slope orders.
+All geometric and endpoint identities hold over the rationals.
+Each pair of the three final conditions has a rational witness.
+Projection factor counts (3, 2, 1 variables): 10 17 48
+Open sectors (first, second, admissible second, admissible third): 21 163 130 523
+No open sector is feasible.
+Component 0: phase 25, all 19-step walks have the required 35 marks.
+Component 1: phase 14, all 19-step walks have the required 35 marks.
+Component 0: all 100 historical 68-step cuts contain the forbidden order.
+Component 1: all 100 historical 68-step cuts contain the forbidden order.
+Checked 103,765 extracted actions and both lists of 53 recurrent zero-cost arcs.
+Pseudoline construction: 140 exchanges per 41 labels.
+Straight construction: 58 exchanges per 17 labels.
++ sh check.sh
+Only zero and eight occur as critical return costs through nine.
+Component 0: 47 states, 256 arcs on returns of cost at most eight.
+Only zero and eight occur as critical return costs through nine.
+Component 1: 47 states, 248 arcs on returns of cost at most eight.
+Checked 1189592 off-critical arc inequalities. Every such closed walk has length at most 18 times its cost.
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+returns0.tsv: 424 avoidance states, no closed avoiding walk of cost eight.
+returns1.tsv: 319 avoidance states, no closed avoiding walk of cost eight.
+Both tiles pass internally and at all four ordered junctions. Their widths are 19 and 20.
+The finite 109-wire reversal gives 372 distinct twelve-sets.
+80 steps at reward 273: excluded
+97 steps at reward 331: excluded
+109 steps at reward 372: attained
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart31-len20: 20 actions, 58 marked chords, 56 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart8-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+Word k12-chart32-len18: 18 actions, 50 marked chords, 84 forced signs, 18 strict bracket comparisons with canceled product
+29 forbidden words verified; 662 product states; no avoiding return of length 109 and cost 8.

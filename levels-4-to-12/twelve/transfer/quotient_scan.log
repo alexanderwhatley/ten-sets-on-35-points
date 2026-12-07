@@ -1,0 +1,4 @@
+k=12 physical states 9679697 compact arcs 1922222022 compressedGB 2.18176 workers 4
+all 1922222022 inequalities verified, retained pairs 23561718
+component 0 nodes 66253
+recurrent SCCs 1 states 66253 pairs 103687 labeled actions 103765

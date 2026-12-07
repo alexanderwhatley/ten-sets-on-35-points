@@ -1,0 +1,115 @@
++ c++ -O3 -std=c++20 check_finite.cpp -o finite
+In file included from check_finite.cpp:11:
+levels/stretchability/physical_transfer.cpp: In function ‘int reference::reference_graph_generator_main(int, char**)’:
+levels/stretchability/physical_transfer.cpp:78:1: warning: control reaches end of non-void function [-Wreturn-type]
+   78 | }
+      | ^
++ finite
+k=4 verified all 23 suffix coordinates, n=225 to 235, increment 21
+k=5 verified all 103 suffix coordinates, n=225 to 243, increment 42
+k=6 verified all 515 suffix coordinates, n=225 to 246, increment 53
+k=7 verified all 2799 suffix coordinates, n=225 to 232, increment 19
+k=8 verified all 16242 suffix coordinates, n=225 to 240, increment 43
+k=9 verified all 99355 suffix coordinates, n=225 to 278, increment 160
+All 1441 computed finite maxima agree with the formulas in Appendix A.
++ python rank4_straight_exact.py
+n=60+10h has 120+21h certified edges, h>=0
+n=61+10h has 122+21h certified edges, h>=0
+n=72+10h has 145+21h certified edges, h>=0
+n=63+10h has 126+21h certified edges, h>=0
+n=64+10h has 128+21h certified edges, h>=0
+n=65+10h has 130+21h certified edges, h>=0
+n=66+10h has 132+21h certified edges, h>=0
+n=67+10h has 134+21h certified edges, h>=0
+n=78+10h has 157+21h certified edges, h>=0
+n=69+10h has 138+21h certified edges, h>=0
+All finite sizes verified.
++ python rank5_exact.py
+n=90+18h: 201+42h certified rank-five chords
+n=91+18h: 204+42h certified rank-five chords
+n=92+18h: 206+42h certified rank-five chords
+n=93+18h: 208+42h certified rank-five chords
+n=94+18h: 211+42h certified rank-five chords
+n=95+18h: 213+42h certified rank-five chords
+n=96+18h: 215+42h certified rank-five chords
+n=97+18h: 217+42h certified rank-five chords
+n=98+18h: 220+42h certified rank-five chords
+n=99+18h: 222+42h certified rank-five chords
+n=100+18h: 225+42h certified rank-five chords
+n=83+18h: 185+42h certified rank-five chords
+n=102+18h: 229+42h certified rank-five chords
+n=85+18h: 190+42h certified rank-five chords
+n=104+18h: 234+42h certified rank-five chords
+n=105+18h: 236+42h certified rank-five chords
+n=88+18h: 197+42h certified rank-five chords
+n=89+18h: 199+42h certified rank-five chords
+All finite sizes verified.
++ python rank6_exact.py
+All 21 growing residue classes and every finite prefix verified; 50 explicit exceptional coordinate arrays.
++ python verify_rank7.py
+n=70+7h gives 177+19h edges
+n=78+7h gives 198+19h edges
+n=86+7h gives 220+19h edges
+n=66+7h gives 166+19h edges
+n=88+7h gives 225+19h edges
+n=75+7h gives 190+19h edges
+n=76+7h gives 193+19h edges
+All growing classes and every finite prefix verified.
++ python flexible_certificate.py verify rank8_exact_coordinates.json
+All finite sizes and all 30 growing congruence classes verified at rank 8
++ python verify_rank9.py
+n=265+53h gives 782+160h edges
+n=266+53h gives 785+160h edges
+n=267+53h gives 788+160h edges
+n=268+53h gives 791+160h edges
+n=269+53h gives 794+160h edges
+n=270+53h gives 797+160h edges
+n=271+53h gives 800+160h edges
+n=272+53h gives 803+160h edges
+n=273+53h gives 806+160h edges
+n=274+53h gives 809+160h edges
+n=275+53h gives 812+160h edges
+n=276+53h gives 815+160h edges
+n=277+53h gives 818+160h edges
+n=278+53h gives 821+160h edges
+n=279+53h gives 825+160h edges
+n=333+53h gives 988+160h edges
+n=387+53h gives 1151+160h edges
+n=441+53h gives 1314+160h edges
+n=389+53h gives 1157+160h edges
+n=284+53h gives 840+160h edges
+n=338+53h gives 1003+160h edges
+n=339+53h gives 1006+160h edges
+n=287+53h gives 849+160h edges
+n=288+53h gives 852+160h edges
+n=395+53h gives 1175+160h edges
+n=396+53h gives 1178+160h edges
+n=344+53h gives 1021+160h edges
+n=292+53h gives 864+160h edges
+n=293+53h gives 867+160h edges
+n=294+53h gives 870+160h edges
+n=295+53h gives 873+160h edges
+n=296+53h gives 876+160h edges
+n=244+53h gives 719+160h edges
+n=245+53h gives 722+160h edges
+n=299+53h gives 885+160h edges
+n=300+53h gives 888+160h edges
+n=248+53h gives 731+160h edges
+n=249+53h gives 734+160h edges
+n=250+53h gives 737+160h edges
+n=251+53h gives 740+160h edges
+n=252+53h gives 743+160h edges
+n=253+53h gives 746+160h edges
+n=254+53h gives 749+160h edges
+n=308+53h gives 912+160h edges
+n=256+53h gives 755+160h edges
+n=257+53h gives 758+160h edges
+n=258+53h gives 761+160h edges
+n=259+53h gives 764+160h edges
+n=260+53h gives 767+160h edges
+n=261+53h gives 770+160h edges
+n=262+53h gives 773+160h edges
+n=263+53h gives 776+160h edges
+n=264+53h gives 779+160h edges
+All 53 growing classes and every supplied finite target verified. Unresolved sizes: []
+Finite one-sided comparisons at 85 and 92 and the eventual level-ten upper formula match the recorded value layers.
